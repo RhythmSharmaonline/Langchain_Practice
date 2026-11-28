@@ -12,6 +12,5 @@ model= ChatGoogleGenerativeAI(
     api_key = os.getenv("GOOGLE_API_KEY")
 )
 
-response = model.invoke("Give me 10 creative Indian Startup Ideas name")
-
+response = model.invoke("10 Unique names?")
 print(response.text)
