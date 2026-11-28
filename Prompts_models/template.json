@@ -1,0 +1,19 @@
+{
+    "name": null,
+    "input_variables": [
+        "input_style",
+        "max_output_token",
+        "query",
+        "research_paper",
+        "role"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\n                User Input:\n                {query}\n                You are a {role}.\n\n                Output Length:\n                {max_output_token}\n\n                Research Paper: \n                {research_paper}\n\n                Input Style:\n                {input_style}\n\n                Instructions:\n                - Think step by step.\n                - Give concise explanations.\n                - Use bullet points where appropriate.\n                - If information is insufficient, say so instead of guessing.\n                ",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}
